@@ -1,0 +1,27 @@
+# Task 5: Capture and Analyze Network Traffic Using Wireshark
+
+## Objective
+To capture live network packets using Wireshark and identify different network protocols.
+
+## Tool Used
+- Wireshark
+
+## Protocols Identified
+
+1. **DNS (Domain Name System):** DNS packets are used to translate domain names into IP addresses when accessing websites.
+
+2. **TCP (Transmission Control Protocol):** TCP packets provide reliable communication between devices. They help ensure data is delivered correctly.
+
+3. **UDP (User Datagram Protocol):** UDP packets provide faster communication without establishing the same type of reliable connection as TCP. UDP traffic, including QUIC traffic, was observed.
+
+## Analysis
+Network traffic was captured using Wireshark while browsing websites. Display filters were used to examine DNS, TCP, and UDP packets separately.
+
+The packet details showed communication between devices using different source and destination ports. The capture demonstrated how different protocols are used during network communication.
+
+## Conclusion
+This task provided practical experience in capturing and analyzing network traffic using Wireshark. It helped develop an understanding of DNS, TCP, UDP, packet capture, and network troubleshooting.
+
+## Deliverable
+- `network_traffic_capture.pcap`
+- This report
